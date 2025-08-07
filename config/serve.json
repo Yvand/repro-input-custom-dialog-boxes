@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://mngenvmcap743237.sharepoint.com/sites/caseInputFocus/Shared%20Documents/Forms/AllItems.aspx",
+      "customActions": {
+        "bcdb3b9f-6f4e-4c3c-b489-37913ef70f01": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {
+            "sampleTextOne": "One item is selected in the list",
+            "sampleTextTwo": "This command is always visible."
+          }
+        }
+      }
+    },
+    "inputDemo": {
+      "pageUrl": "https://mngenvmcap743237.sharepoint.com/sites/caseInputFocus/Shared%20Documents/Forms/AllItems.aspx",
+      "customActions": {
+        "bcdb3b9f-6f4e-4c3c-b489-37913ef70f01": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {
+            "sampleTextOne": "One item is selected in the list",
+            "sampleTextTwo": "This command is always visible."
+          }
+        }
+      }
+    }
+  }
+}

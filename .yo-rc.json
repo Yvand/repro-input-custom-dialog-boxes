@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.16.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "repro-input-custom-dialog-boxes",
+    "libraryId": "222b9a83-ddec-44ff-a5df-b70100bb9389",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "repro-input-custom-dialog-boxes",
+    "solutionShortDescription": "repro-input-custom-dialog-boxes description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ListViewCommandSet"
+  }
+}
