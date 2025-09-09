@@ -3,7 +3,7 @@
   "solution": {
     "name": "repro-input-custom-dialog-boxes-client-side-solution",
     "id": "222b9a83-ddec-44ff-a5df-b70100bb9389",
-    "version": "1.0.0.0",
+    "version": "1.1.0.0",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "isDomainIsolated": false,

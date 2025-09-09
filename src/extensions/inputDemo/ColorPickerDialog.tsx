@@ -3,7 +3,7 @@ import * as ReactDOM from 'react-dom';
 import { BaseDialog, IDialogConfiguration } from '@microsoft/sp-dialog';
 import { PrimaryButton, DefaultButton } from '@fluentui/react/lib/Button';
 import { DialogFooter, DialogContent } from '@fluentui/react/lib/Dialog';
-import { TextField } from '@fluentui/react/lib/TextField';
+import { Input } from '@fluentui/react-components';
 
 interface IColorPickerDialogContentProps {
   message: string;
@@ -24,7 +24,8 @@ class ColorPickerDialogContent extends React.Component<IColorPickerDialogContent
     onDismiss={this.props.close}
     showCloseButton={true}
     >
-    <TextField label="Standard" />
+      {/* TextField to Input: https://github.com/microsoft/fluentui/blob/master/apps/public-docsite-v9/src/Concepts/Migration/FromV8/Components/Input.stories.mdx */}
+    <Input />
     <DialogFooter>
         <DefaultButton text='Cancel' title='Cancel' onClick={this.props.close} />
         <PrimaryButton text='OK' title='OK' onClick={this.props.close} />
