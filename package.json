@@ -13,11 +13,11 @@
     "test": "gulp test"
   },
   "dependencies": {
+    "@fluentui/react": "^8.123.5",
     "@microsoft/decorators": "1.21.1",
     "@microsoft/sp-core-library": "1.21.1",
     "@microsoft/sp-dialog": "1.21.1",
     "@microsoft/sp-listview-extensibility": "1.21.1",
-    "office-ui-fabric-react": "^7.204.1",
     "react": "17.0.1",
     "react-dom": "17.0.1",
     "tslib": "2.3.1"
